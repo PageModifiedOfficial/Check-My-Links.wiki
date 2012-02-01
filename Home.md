@@ -32,7 +32,7 @@ I hope to create an options page for the extension which will allow you to add c
 
 If you have any problems with the extension, please add them to the issues board:
 
-https://github.com/happenchance/Check-My-Links/issues
+https://github.com/ocodia/Check-My-Links/issues
 
 Comments and feedback are welcome both here and directly to me on Twitter (@ocodia).
 
