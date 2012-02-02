@@ -26,11 +26,16 @@ HTTP response codes and the full URLs of broken links are published in the Conso
 * adservices.google.com
 * appliedsemantics.com
 
-I hope to create an options page for the extension which will allow you to add custom domains to this blacklist in the future, in the meantime if you have suggestions for this list, please let me know.
+To add your own URLs or domains to the exclusion list, look at the options page for the extension. 
+
+How to view the extension options:
+
+1. Go to: chrome://settings/extensions
+2. Click on the 'options' link listed under the 'Check My Links' extension
 
 ## Issues
 
-If you have any problems with the extension, please add them to the issues board:
+If you have any problems with the extension, please add them to the issues list:
 
 https://github.com/ocodia/Check-My-Links/issues
 
