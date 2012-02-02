@@ -16,7 +16,7 @@ Check My Links will not check links with a link relation attribute of 'nofollow'
 ## Advanced
 HTTP response codes and the full URLs of broken links are published in the Console log (Found in: 'Chrome > Tools > Javascript Console' or Ctrl+Shift+J). 
 
-## Ads
+## Ads and excluding URLs/domains
 'Check My Links' initially considered all links equal, and checked them all regardless of which domain they were pointing to. However, some users have asked for the extension to skip Google Adsense links (for obvious reasons). I've since added a few domains to an internal blacklist which the extension will use to skip these links, this list includes:
 
 * googleleads.g.doubleclick.net
