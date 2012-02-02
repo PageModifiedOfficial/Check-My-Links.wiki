@@ -43,7 +43,7 @@ Comments and feedback are welcome both here and directly to me on Twitter (@ocod
 
 ## Payback
 
-If you use this extension regularly, please donate a few quid for it's upkeep.
+If you use this extension regularly, please donate a few quid for its upkeep.
 
 [![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](http://flattr.com/thing/474052/Check-My-Links)
 
