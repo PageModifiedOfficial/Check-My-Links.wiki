@@ -37,14 +37,8 @@ How to view the extension options:
 
 If you have any problems with the extension, please add them to the issues list:
 
-https://github.com/ocodia/Check-My-Links/issues
+https://github.com/ValleyHosting/Check-My-Links/issues
 
-Comments and feedback are welcome both here and directly to me on Twitter (@ocodia).
-
-## Payback
-
-If you use this extension regularly, please donate a few quid for its upkeep.
-
-[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](http://flattr.com/thing/474052/Check-My-Links)
+Comments and feedback are welcome both here and directly at support@pagemodified.com.
 
 Thanks!
