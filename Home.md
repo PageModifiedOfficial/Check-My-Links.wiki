@@ -37,7 +37,7 @@ How to view the extension options:
 
 If you have any problems with the extension, please add them to the issues list:
 
-https://github.com/ValleyHosting/Check-My-Links/issues
+https://github.com/PageModifiedOfficial/Check-My-Links/issues
 
 Comments and feedback are welcome both here and directly at support@pagemodified.com.
 
